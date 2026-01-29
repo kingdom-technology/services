@@ -5,7 +5,7 @@ Secure Cloud • DevSecOps • Platform Engineering
 Specializing in AWS GovCloud, FedRAMP High, and DoD IL5
 
 ## 1️⃣ Secure Application Onboarding Package
-Make any third-party or internal application secure, compliant, and production-ready.
+Bring third-party or internal applications into a secure, compliant, and production-ready.
 Includes:
 - Secure image ingestion into ECR
 - Digest verification & supply-chain controls
